@@ -1,0 +1,28 @@
+# Gradle файлове и кеш
+.gradle/
+build/
+/*/build/
+
+# Локални конфигурации (пътища до SDK и др.)
+local.properties
+
+# Android Studio / IntelliJ файлове
+*.iml
+.idea/*
+
+# Генерирани файлове за компилация
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Log файлове
+*.log
+
+# Файлове на операционната система
+.DS_Store
+Thumbs.db
+
+# Keystore файлове (важно за сигурността!)
+*.jks
+*.keystore
